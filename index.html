@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>MecZero</title>
+<meta name="description" content="MecZero: mantención estructural centralizada (GMAO móvil) para Manufacturas Andina S.A. Prototipo de demostración.">
+<meta name="theme-color" content="#FFC20E">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="MecZero">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<div id="app" class="noshell">
+  <header id="hd"></header>
+  <div class="hz" aria-hidden="true"></div>
+  <div id="body"><nav id="nav" aria-label="Secciones"></nav><main id="view"><div id="splash" class="splash"><div class="logo big"><span class="mk">M</span><span>MecZero</span></div><div class="pg"><b style="width:100%" class="indet"></b></div><p class="mu" id="splash-m">Iniciando…</p></div></main></div>
+</div>
+<div id="toasts" role="status" aria-live="polite"></div>
+<div id="modal" hidden></div>
+<noscript><p style="padding:24px">MecZero necesita JavaScript activado.</p></noscript>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
